@@ -1,10 +1,10 @@
 [gd_scene format=4 uid="uid://ctgu55yk61xlr"]
 
-[ext_resource type="Texture2D" uid="uid://bh3qk2v4kcu7m" path="res://temp_assets/spritesheet_tiles.png" id="1_0xm2m"]
-[ext_resource type="PackedScene" uid="uid://cjtfgh30tnmmy" path="res://player.tscn" id="2_h2yge"]
+[ext_resource type="Texture2D" uid="uid://bh3qk2v4kcu7m" path="res://temp_assets/spritesheet_tiles.png" id="1_0wfyh"]
+[ext_resource type="PackedScene" uid="uid://cjtfgh30tnmmy" path="res://scenes/player.tscn" id="2_sugp2"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_1bvp3"]
-texture = ExtResource("1_0xm2m")
+texture = ExtResource("1_0wfyh")
 texture_region_size = Vector2i(64, 64)
 0:0/0 = 0
 0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
@@ -249,8 +249,8 @@ sources/0 = SubResource("TileSetAtlasSource_1bvp3")
 
 [node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=1715702621]
 position = Vector2(-1, 0)
-tile_map_data = PackedByteArray("AAAAAAAAAAAAAAAAAAABAAAAAAAAAAMAAAACAAAAAAAAAAMAAAADAAAAAAAAAAMAAAAEAAAAAAAAAAMAAAAFAAAAAAAAAAEAAAAGAAAAAAAAAAIAAAA=")
+tile_map_data = PackedByteArray("AAAAAAAAAAAAAAAAAAABAAAAAAAAAAMAAAACAAAAAAAAAAMAAAADAAAAAAAAAAMAAAAEAAAAAAAAAAMAAAAFAAAAAAAAAAEAAAAGAAAAAAAAAAIAAAAAAAEAAAAAAAcAAAAAAAIAAAAAAAcAAAAAAAMAAAAAAAcAAAAAAAQAAAAAAAcAAAAAAAYAAAAAAAcAAAAAAAcAAAAAAAcAAAAAAAUAAAAAAAcAAAA=")
 tile_set = SubResource("TileSet_vemod")
 
-[node name="Player" parent="." unique_id=1326826991 instance=ExtResource("2_h2yge")]
+[node name="Player" parent="." unique_id=1326826991 instance=ExtResource("2_sugp2")]
 position = Vector2(35, -97)
